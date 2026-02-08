@@ -1,0 +1,22 @@
+/* Bookshelf component styles */
+.bookshelf {
+  padding: 20px;
+}
+
+.bookshelfDiv {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.formDiv {
+  padding: 15px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+.bookCardsDiv {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
